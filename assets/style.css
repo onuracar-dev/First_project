@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+@font-face {
+    src: url(/font/Azonix.otf);
+    font-family: Azonix;
+}
+
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+h2 {
+    color: hsl(216, 71%, 99%);
+    margin-left: -1vw;
+    font-size: 2.5em;
+    font-family: Azonix;
+}
+
+span {
+    color: turquoise;
+}
+
+.navbar {
+    background-color: hsl(229, 23%, 18%);
+    padding: 30px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: right;
+    list-style-type: none;
+    align-items: center;
+    gap: 3rem;
+    margin-right: 0;
+    font-family: Azonix;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: hsl(216, 71%, 99%);
+    font-size: 1.4em;
+    transition: 0.2s ease-in-out;
+    display: inline-block;
+}
+
+.navbar button {
+    display: block;
+    width: 15px;
+    height: 15px;
+    margin-right: 0;
+}
+
+.navbar ul a:hover {
+    transform: scale(1.2);
+}
+
+main {
+    background-color:hsl(228, 24%, 30%) ;
+    padding-left: 100px;
+}
+
+h3 {
+    padding: 150px;
+    padding-bottom: 50px;
+    padding-top: 100px;
+    font-size: 3em;
+    padding-left: 0;
+    white-space: pre;
+    color: hsl(216, 71%, 99%);
+    font-family: Azonix;
+}
+
+p {
+    padding-left: 130px;
+    font-size: 1.4em;
+    padding-left: 0;
+    color: hsl(216, 71%, 99%);
+    font-family: Azonix;
+}
+
+
+img {
+    width: 400px;
+    float: right;
+    margin-top: -280px;
+    margin-right: 50px;
+    position: relative;
+    top: 100px;
+}
+
+footer {
+    background-color: hsl(229, 23%, 18%);
+    padding: 30px;
+    font-family: Azonix;
+}
